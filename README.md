@@ -4,7 +4,7 @@ A Streamlit-based News Research Assistant that leverages Google Generative AI (G
 
 ## Features
 
-- **URL-based Content Loading**: Input up to 3 news article URLs for analysis
+- **URL-based Content Loading**: Input up to 5 news article URLs for analysis
 - **Intelligent Document Processing**: Automatically loads, splits, and processes articles using LangChain
 - **Vector-based Search**: Uses FAISS vector store with Google Generative AI embeddings for semantic search
 - **Question-Answering**: Ask questions about the loaded articles and get accurate answers with source references
@@ -66,7 +66,7 @@ streamlit run main.py
 2. The application will open in your default web browser.
 
 3. **Step 1 - Load Articles**:
-   - Enter up to 3 news article URLs in the sidebar
+   - Enter up to 5 news article URLs in the sidebar
    - Click the "Process URLs" button
    - Wait for the processing to complete (data loading, splitting, and embedding)
 

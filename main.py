@@ -25,7 +25,7 @@ st.sidebar.title('News Article Urls')
 google_api_key = os.getenv("GOOGLE_API_KEY")
 
 # Get URLs from user input
-for i in range(3):
+for i in range(5):
     url = st.sidebar.text_input(f'URL{i+1}')
     urls.append(url)
 llm = ChatGoogleGenerativeAI(
